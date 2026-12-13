@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yeomij.github.io/soonyeon-suwan/sitemap.xml
